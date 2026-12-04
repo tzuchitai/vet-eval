@@ -1348,5 +1348,16 @@
     "deadline": "",
     "status": "已決議",
     "source": "LINE群組"
+  },
+  {
+    "id": "m20261204-001",
+    "date": "2026-12-04",
+    "category": "藥品與庫存",
+    "title": "Cerenia 需冷藏保存",
+    "summary": "Cerenia 要放冰箱冷藏保存，用完請記得放回冰箱。",
+    "owner": "全體助理、醫師",
+    "deadline": "",
+    "status": "已決議",
+    "source": "LINE群組"
   }
 ]
