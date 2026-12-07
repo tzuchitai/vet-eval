@@ -1414,5 +1414,16 @@
     "deadline": "",
     "status": "已決議",
     "source": "LINE群組"
+  },
+  {
+    "id": "m20261208-001",
+    "date": "2026-12-08",
+    "category": "看診流程",
+    "title": "胰臟炎檢測項目：目前使用 PL",
+    "summary": "目前胰臟炎檢測使用 PL，已不再使用 CPL 與 FPL。",
+    "owner": "醫師、助理",
+    "deadline": "",
+    "status": "已決議",
+    "source": "LINE群組"
   }
 ]
