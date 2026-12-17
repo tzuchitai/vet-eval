@@ -1447,5 +1447,16 @@
     "deadline": "",
     "status": "已決議",
     "source": "LINE群組"
+  },
+  {
+    "id": "m20261217-001",
+    "date": "2026-12-17",
+    "category": "環境與設備",
+    "title": "IDEXX 耗損片回報：透過 CAAC 找 IDEXX、三天內填寫並打勾",
+    "summary": "有 IDEXX 耗損片時，可直接在 CAAC 搜尋「IDEXX」請其協助填寫；機台相關問題也可在該處詢問（各種耗損片模板、耗材模板都放在備註裡）。耗損回報需在三天內填寫完畢，填寫完成後記得打勾。",
+    "owner": "全體",
+    "deadline": "耗損發生後三天內",
+    "status": "已決議",
+    "source": "LINE群組"
   }
 ]
