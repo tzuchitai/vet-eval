@@ -1590,5 +1590,16 @@
     "deadline": "",
     "status": "已決議",
     "source": "LINE群組"
+  },
+  {
+    "id": "m20261231-002",
+    "date": "2026-12-31",
+    "category": "藥品與庫存",
+    "title": "NaCl 點滴統一放在手術室，舊的用完再開新的",
+    "summary": "NaCl 點滴的存放位置為手術室；手術室內尚有未用完的舊點滴，須先用完再開新的。",
+    "owner": "全體",
+    "deadline": "",
+    "status": "已決議",
+    "source": "LINE群組"
   }
 ]
