@@ -1579,5 +1579,16 @@
     "deadline": "",
     "status": "已決議",
     "source": "LINE群組"
+  },
+  {
+    "id": "m20261231-001",
+    "date": "2026-12-31",
+    "category": "收費與帳務",
+    "title": "QR Code 結帳後須同步入 POS 與病例系統帳",
+    "summary": "以 QR Code 結帳收款後，須記得同時在 POS 與病例系統入帳，避免漏帳。",
+    "owner": "櫃台助理",
+    "deadline": "",
+    "status": "已決議",
+    "source": "LINE群組"
   }
 ]
